@@ -1,7 +1,7 @@
 # .ramaeditor™ Software Suite
 
 India's own professional word processor, with the **.rama** format.
-Made in India. Developed using AI. Runs without internet (only a few searches, such as PubChem, need it).
+Made in India. Developed using AI. Runs without internet. 
 
 ### [⬇ Download for Windows](../../releases/latest)
 
