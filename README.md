@@ -26,19 +26,44 @@ Version 1.0.0 (Beta) · Windows 10 or 11, 64-bit · one Set-up installs all thre
 
 ## Try it, then buy
 
-You can try .ramaeditor with every tool open. A weekly reminder appears until it is activated.
+You can try .ramaeditor with every tool open. It is a 30-day trial. After 30 days you have to buy a licence and activate it. The software keeps working without any restrictions and issues a notice that the official trail period has expired. Licensed users will get the updates and bug fixes.  
 
 - India: ₹800 + tax for personal use; ₹2,500 + tax per user for business.
 - Other countries have their own prices.
-- Each user gets 5 licence files, to install on 5 different computers, for the user and their family. Each file works on the computer it was made for.
+- Each user gets 5 licences for the user and their family memebers. 
 
 To get a licence, open **File ▸ Options ▸ About ▸ Licence and activation**, press **Copy email**, paste it into a new email, add your payment details and send it.
 
-## Report a problem
+## Join as Developer
+Become a recognised **Application Developer and AI Trainer** for .ramaeditor.
 
-Open the **Issues** tab and press **New issue**. Write which program you used, your Windows version, what you did and what happened.
+# Opportunities
 
-Issues can be read by everyone. Do not put private documents, your licence or payment details there. For those, write by email.
+- Work on call as Application Developer and AI Trainer. Developers are given support calls.
+- Local charges are paid for every visit.
+- Give special training to licensed users near you.
+- Bring a buying organisation: when their payment reaches us, you get a free lifetime licence.
+- One town or city, one Developer. At present an allotted town or city is blocked for others. More Developers will be allocated based on demand.
+  
+# Job prospects
+
+If the company wishes to open a branch, recognised Developers may be given job opportunities.
+
+# Who can join
+
+- India: 8th class pass, and able to read and write the local language.
+- Other countries: a basic degree (any degree), and able to read and write the local language.
+
+# How to join
+
+- Register, then learn .ramaeditor, .sivaeditor and .kiraneditor.
+- Pass the 2-hour examination: 30 minutes each for the three programs and a local language of your choice.
+- After passing, pay the one-time verification charge of INR 5,800 (non-refundable). Background verification takes 30 days.
+- You are recognised as a Developer. The certificate is valid for 6 years.
+- Before you register, check on the Developers page of www.ramaeditor.com that your town or city is not already taken.
+
+# Open the registration form 
+Do not type bank, card, identity number or password details in the form. Check https://www.ramaeditor.com
 
 ## Contact
 
