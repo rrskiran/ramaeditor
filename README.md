@@ -67,9 +67,9 @@ Do not type bank, card, identity number or password details in the form. Check h
 
 ## Contact
 
-reddykiran.rsr@gmail.com
+ramaeditorindia@gmail.com
 
 ## Copyright
 
-© 2026 Rama Sivakiran Reddy. All rights reserved.
+© 2026 Rama Sivakiran R. All rights reserved.
 This page offers the software for download; the source code is not published. Use of the software is governed by the licence agreement shown in the Set-up.
